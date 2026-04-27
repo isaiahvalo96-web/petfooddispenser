@@ -1,0 +1,5 @@
+{
+  "framework": "nextjs",
+  "installCommand": "cd web-dashboard && npm ci",
+  "buildCommand": "cd web-dashboard && npm run build && rm -rf ../.next && cp -r .next ../.next"
+}
